@@ -1,329 +1,434 @@
 
-# 💻 Web Development Training Diary
+# Web Development Training Diary
 
-### Daily Learning Journal | 22 June 2026 – 24 July 2026
+**Daily Learning Journal**
 
-> A record of my learning journey, practical exercises, and project development during my web development training.
+`22 June 2026 — 24 July 2026` · `5 Weeks` · `Full Stack Web Development`
 
 ---
 
-## 📌 Training Overview
+## About This Diary
 
-| Detail | Information |
+This diary documents my web development training, from learning the basics of HTML and CSS to building a full-stack application using React, Node.js, Express.js and MongoDB.
+
+I have kept a record of what I worked on each day, the concepts I explored and how I gradually moved from learning individual technologies to using them together in a practical project.
+
+The final part of the training was focused on **FinTrack**, a personal finance management application that I developed as part of my practical work.
+
+---
+
+## Training Details
+
+| Particular | Details |
 |:--|:--|
-| **Training Period** | 22 June – 24 July 2026 |
-| **Domain** | Full Stack Web Development |
-| **Technologies** | HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB |
-| **Major Project** | FinTrack – Personal Finance Management System |
-| **Duration** | 5 Weeks |
+| Training period | 22 June – 24 July 2026 |
+| Duration | 5 weeks |
+| Training domain | Full Stack Web Development |
+| Frontend | HTML, CSS, JavaScript, React.js |
+| Backend | Node.js, Express.js |
+| Database | MongoDB, Mongoose |
+| Major project | FinTrack – Personal Finance Management System |
 
-## 🗂️ Learning Roadmap
+## Learning Progress
 
-| Week | Learning Focus |
-|:--|:--|
-| Week 01 | HTML, CSS & JavaScript Fundamentals |
-| Week 02 | JavaScript & Introduction to React |
-| Week 03 | React.js, Node.js & Express.js |
-| Week 04 | MongoDB, Mongoose & FinTrack Setup |
-| Week 05 | FinTrack Development, Integration & Testing |
-
----
-
-# 📅 WEEK 01
-### 22 June – 28 June 2026
-**Focus:** Introduction to Web Development, HTML, CSS & JavaScript
+| Week | Period | Main Focus |
+|:--|:--|:--|
+| 01 | 22–28 June | HTML, CSS and JavaScript fundamentals |
+| 02 | 29 June–05 July | JavaScript and introduction to React |
+| 03 | 06–12 July | React, Node.js and Express.js |
+| 04 | 13–19 July | MongoDB and FinTrack project setup |
+| 05 | 20–24 July | FinTrack development and testing |
 
 ---
 
-### 🗓️ Day 01 — 22 June 2026
-**Getting Started with Web Development**
+# Week 01 — Getting Started with Web Development
 
-Today was my first day of training. I started learning the basics of web development and understood how websites are created. I learned about HTML, its structure, tags, headings, paragraphs, links and images. I also practised writing my first basic HTML page.
+**22 June – 28 June 2026**
 
-### 🗓️ Day 02 — 23 June 2026
+*Learning focus: HTML, CSS and the fundamentals of JavaScript.*
+
+The first week was about understanding how websites are built. I started with HTML, moved on to CSS and then began learning JavaScript. Most of the work involved understanding the basics and trying small examples rather than building anything complicated.
+
+---
+
+### Day 01 — Monday, 22 June 2026
+
+**Getting Started with HTML**
+
+It was my first day of training, so we started with the basics of how websites are put together. I learned what HTML does and how a basic webpage is structured. I tried out headings, paragraphs, links and images by making a simple HTML page.
+
+### Day 02 — Tuesday, 23 June 2026
+
 **HTML Elements and Forms**
 
-Today I continued learning HTML. I studied lists, tables, forms, input fields and different HTML elements. I practised creating a simple registration form and understood how different elements are used to collect information from users.
+I continued with HTML and explored lists, tables and different form elements. I also tried creating a small registration form. This helped me understand how websites collect information from users and how different HTML elements are used for different purposes.
 
-### 🗓️ Day 03 — 24 June 2026
+### Day 03 — Wednesday, 24 June 2026
+
 **Introduction to CSS**
 
-Today I started learning CSS. I learned how to apply colours, backgrounds, fonts, margins, padding and borders to HTML elements. I also understood the difference between inline, internal and external CSS and practised styling a basic webpage.
+Today I started working with CSS. I used colours, fonts, backgrounds, margins, padding and borders to style the HTML pages I had created. I also tried inline, internal and external CSS to understand the different ways styles can be applied.
 
-### 🗓️ Day 04 — 25 June 2026
+### Day 04 — Thursday, 25 June 2026
+
 **CSS Layouts and Responsive Design**
 
-Today I learned more CSS concepts like Flexbox, positioning, selectors and responsive design basics. I practised creating simple webpage layouts and understood how CSS helps in making websites look attractive and properly organised. I also revised the HTML and CSS concepts covered so far.
+I explored CSS selectors, Flexbox and positioning today. I tried arranging elements into different layouts and made some changes to see how they behaved at different screen sizes. I also revised the HTML and CSS concepts covered during the first four days.
 
-### 🗓️ Day 05 — 26 June 2026
-**JavaScript Fundamentals**
+### Day 05 — Friday, 26 June 2026
 
-Today I started learning JavaScript. I understood why JavaScript is important for making websites interactive. I learned variables, data types, operators and basic input/output statements. I also practised some simple JavaScript programs.
+**Introduction to JavaScript**
 
-### 🗓️ Day 06 — 27 June 2026
-**Conditional Statements and Loops**
+After completing the initial HTML and CSS topics, I moved on to JavaScript. I learned about variables, data types, operators and basic input and output. I wrote a few small programs to get familiar with the syntax and understand how JavaScript adds functionality to a webpage.
 
-Today I learned about conditional statements like if, else and switch. I also studied loops such as for, while and do-while. I practised programs based on conditions and loops to improve my problem-solving skills.
+### Day 06 — Saturday, 27 June 2026
 
-### 🗓️ Day 07 — 28 June 2026
+**Conditions and Loops**
+
+I worked with conditional statements such as `if`, `else` and `switch`. I also practised `for`, `while` and `do-while` loops. I solved a few basic programming questions to understand how conditions and loops control the flow of a program.
+
+### Day 07 — Sunday, 28 June 2026
+
 **Functions and Arrays**
 
-Today I learned about functions, arrays and basic string operations in JavaScript. I practised writing small programs using functions and arrays. I also revised the JavaScript concepts that I had learned during the week.
+Today I practised functions, arrays and basic string operations in JavaScript. I wrote small examples using these concepts and revised the topics covered throughout the week. I am getting more comfortable writing basic JavaScript programs now.
 
 ---
 
-### ✅ Week 01 — Learning Summary
+### Week 01 Review
 
-- Understood the basic structure of web pages using HTML.
-- Learned to style webpages using CSS.
-- Practised Flexbox and basic responsive layouts.
-- Started JavaScript programming.
-- Developed a basic understanding of programming logic.
+By the end of the first week, I had covered the basic building blocks of frontend development.
 
----
-
-# 📅 WEEK 02
-### 29 June – 05 July 2026
-**Focus:** Advanced JavaScript Concepts & Introduction to React.js
+- Created basic webpages using HTML.
+- Styled elements and layouts using CSS.
+- Practised Flexbox and responsive design basics.
+- Started programming with JavaScript.
+- Understood variables, conditions, loops, functions and arrays.
 
 ---
 
-### 🗓️ Day 08 — 29 June 2026
-**JavaScript Objects and Array Methods**
+# Week 02 — JavaScript and the Introduction to React
 
-Today I studied JavaScript objects and different ways of accessing and modifying object properties. I also learned about array methods like map(), filter() and forEach(). I practised using these methods with different examples.
+**29 June – 05 July 2026**
 
-### 🗓️ Day 09 — 30 June 2026
+*Learning focus: DOM manipulation, modern JavaScript and React fundamentals.*
+
+This week I spent more time with JavaScript before moving to React. I started understanding how JavaScript interacts with webpages and then explored how React makes it easier to build interfaces using reusable components.
+
+---
+
+### Day 08 — Monday, 29 June 2026
+
+**Objects and Array Methods**
+
+I learned how to store related information using JavaScript objects and how to access or modify their properties. I also practised array methods like `map()`, `filter()` and `forEach()`. These methods made it easier to work with lists of data.
+
+### Day 09 — Tuesday, 30 June 2026
+
 **Document Object Model (DOM)**
 
-Today I learned about the Document Object Model (DOM). I understood how JavaScript can access and modify HTML elements. I practised selecting elements, changing their content and modifying CSS styles using JavaScript.
+Today I explored the DOM and how JavaScript interacts with HTML elements. I practised selecting elements, changing their text and modifying their styles through JavaScript. It was useful to see how a webpage can be updated without manually changing the HTML.
 
-### 🗓️ Day 10 — 01 July 2026
+### Day 10 — Wednesday, 01 July 2026
+
 **Events and Event Handling**
 
-Today I learned about JavaScript events and event listeners. I practised handling button clicks, form submissions and user interactions. I also created small interactive examples to understand how JavaScript responds to user actions.
+I worked with events and event listeners today. I connected button clicks and form submissions to JavaScript and tested how the webpage responded to different user actions. This helped me understand how interactive features are created.
 
-### 🗓️ Day 11 — 02 July 2026
+### Day 11 — Thursday, 02 July 2026
+
 **Modern JavaScript Concepts**
 
-Today I studied important JavaScript concepts like scope, arrow functions, template literals and basic error handling. I also got an introduction to asynchronous JavaScript and promises. I practised some problems to strengthen my understanding.
+Today I covered scope, arrow functions, template literals and basic error handling. I also got an introduction to asynchronous JavaScript and promises. Some of these concepts were new to me, so I spent time going through examples to understand how they work.
 
-### 🗓️ Day 12 — 03 July 2026
+### Day 12 — Friday, 03 July 2026
+
 **Introduction to React.js**
 
-Today I started learning React.js. I understood what React is, why it is used and how it helps in building modern user interfaces. I also learned about components, JSX and how to create a basic React application using Vite.
+I started learning React today. I understood what React is, why it is used and how it helps in building user interfaces. I also created a basic React application using Vite and learned about JSX and components.
 
-### 🗓️ Day 13 — 04 July 2026
-**React Components and Props**
+### Day 13 — Saturday, 04 July 2026
 
-Today I learned about React functional components and props. I understood how components can be reused and how data can be passed from one component to another. I practised creating multiple components and combining them into a webpage.
+**Components and Props**
 
-### 🗓️ Day 14 — 05 July 2026
+I practised creating functional components and passing data between them using props. I also learned why reusable components are useful when building larger applications. Putting multiple components together helped me understand how a React interface is organised.
+
+### Day 14 — Sunday, 05 July 2026
+
 **State Management with useState**
 
-Today I studied React state and the useState hook. I learned how to manage changing data inside components. I practised creating a counter application and understood how React updates the user interface when state changes.
+Today I learned about React state and the `useState` hook. I used it to build a small counter application and observed how changing the state updates the user interface. This was my first practical experience with managing dynamic data in React.
 
 ---
 
-### ✅ Week 02 — Learning Summary
+### Week 02 Review
 
-- Improved understanding of JavaScript objects and array methods.
+This week helped me move beyond basic JavaScript and understand how modern frontend applications are structured.
+
+- Practised objects and array methods.
 - Learned DOM manipulation and event handling.
-- Explored modern JavaScript features.
-- Started working with React and JSX.
-- Understood components, props and state management.
+- Explored asynchronous JavaScript and promises.
+- Created a React application using Vite.
+- Worked with components, props and state.
 
 ---
 
-# 📅 WEEK 03
-### 06 July – 12 July 2026
-**Focus:** React.js, Backend Development & REST APIs
+# Week 03 — React and Backend Development
+
+**06 July – 12 July 2026**
+
+*Learning focus: React hooks, routing, Node.js, Express.js and REST APIs.*
+
+After getting familiar with React, I started exploring backend development. This was an important part of the training because I began understanding how the frontend communicates with a server and how applications handle data behind the scenes.
 
 ---
 
-### 🗓️ Day 15 — 06 July 2026
+### Day 15 — Monday, 06 July 2026
+
 **React Events and Conditional Rendering**
 
-Today I continued learning React and studied event handling, conditional rendering and rendering lists using map(). I practised displaying dynamic data and handling user interactions inside React components.
+I continued working with React and explored event handling and conditional rendering. I also practised displaying lists of data using `map()`. These concepts helped me understand how React interfaces can change based on user actions and application data.
 
-### 🗓️ Day 16 — 07 July 2026
+### Day 16 — Tuesday, 07 July 2026
+
 **React Hooks and Forms**
 
-Today I learned about the useEffect hook and its uses in React. I understood how side effects can be handled and how data can be fetched from APIs. I also practised working with forms and managing input values.
+Today I worked with the `useEffect` hook and learned how it can be used to handle side effects, such as fetching data from APIs. I also created forms and practised managing input values inside React components.
 
-### 🗓️ Day 17 — 08 July 2026
+### Day 17 — Wednesday, 08 July 2026
+
 **React Router and Navigation**
 
-Today I learned about React Router and how navigation between different pages works in a single-page application. I practised creating multiple routes and organising a React project into different components and folders.
+I learned how React Router is used to navigate between different pages in a single-page application. I created multiple routes and organised components into separate files and folders. This gave me a better idea of how larger React projects are structured.
 
-### 🗓️ Day 18 — 09 July 2026
+### Day 18 — Thursday, 09 July 2026
+
 **Introduction to Node.js**
 
-Today I started learning Node.js. I understood what Node.js is and how JavaScript can be used outside the browser. I learned about npm, packages, modules and the basic Node.js environment. I also practised running JavaScript files using Node.js.
+Today I started learning Node.js. I understood how JavaScript can run outside the browser and how Node.js is used for backend development. I also explored npm, packages and modules, and practised running JavaScript files directly from the terminal.
 
-### 🗓️ Day 19 — 10 July 2026
+### Day 19 — Friday, 10 July 2026
+
 **Backend Development with Express.js**
 
-Today I learned about Express.js, which is used to build backend applications using Node.js. I practised creating an Express server, defining routes and handling HTTP requests and responses.
+I started working with Express.js, a framework used with Node.js to build backend applications. I created a simple server, added routes and practised handling HTTP requests and responses.
 
-### 🗓️ Day 20 — 11 July 2026
+### Day 20 — Saturday, 11 July 2026
+
 **REST APIs and HTTP Methods**
 
-Today I studied REST APIs and different HTTP methods like GET, POST, PUT and DELETE. I understood how the frontend communicates with the backend and how data is transferred in JSON format. I practised creating basic API endpoints.
+Today I learned about REST APIs and the purpose of HTTP methods such as `GET`, `POST`, `PUT` and `DELETE`. I created some basic API endpoints and understood how a frontend application can send requests to a backend and receive data in JSON format.
 
-### 🗓️ Day 21 — 12 July 2026
-**Express Middleware and Error Handling**
+### Day 21 — Sunday, 12 July 2026
 
-Today I learned about middleware, request parameters, query parameters and error handling in Express.js. I also revised the Node.js and Express concepts and practised building a small backend application.
+**Middleware and Error Handling**
 
----
-
-### ✅ Week 03 — Learning Summary
-
-- Learned React hooks, routing and dynamic rendering.
-- Understood the role of Node.js in backend development.
-- Created basic servers using Express.js.
-- Learned REST API concepts and HTTP methods.
-- Understood how frontend and backend applications communicate.
+I explored Express middleware, route parameters and query parameters today. I also looked at basic error handling and revised the backend concepts covered during the week. I practised putting these concepts together in a small Express application.
 
 ---
 
-# 📅 WEEK 04
-### 13 July – 19 July 2026
-**Focus:** MongoDB, Database Connectivity & FinTrack Project Setup
+### Week 03 Review
+
+By the end of this week, I had started understanding both sides of a web application.
+
+- Worked with React hooks and routing.
+- Learned how Node.js runs JavaScript on the server.
+- Created a basic backend using Express.js.
+- Practised REST API development and HTTP methods.
+- Understood the communication between frontend and backend.
 
 ---
 
-### 🗓️ Day 22 — 13 July 2026
+# Week 04 — MongoDB and Starting FinTrack
+
+**13 July – 19 July 2026**
+
+*Learning focus: Database fundamentals, MongoDB, Mongoose and project development.*
+
+This week started with database concepts and gradually moved towards practical project work. After learning how to build the frontend and backend separately, I began connecting these concepts while setting up FinTrack.
+
+---
+
+### Day 22 — Monday, 13 July 2026
+
 **Introduction to MongoDB**
 
-Today I started learning MongoDB. I understood the difference between SQL and NoSQL databases and learned about databases, collections and documents. I also explored MongoDB Atlas and understood how a cloud database can be used in an application.
+Today I started learning MongoDB. I explored the difference between SQL and NoSQL databases and learned about databases, collections and documents. I also looked at MongoDB Atlas and understood how a cloud-hosted database can be used in a web application.
 
-### 🗓️ Day 23 — 14 July 2026
+### Day 23 — Tuesday, 14 July 2026
+
 **MongoDB CRUD Operations**
 
-Today I learned basic MongoDB operations like inserting, reading, updating and deleting documents. I practised working with collections and understood how application data is stored in MongoDB.
+I practised the basic database operations of creating, reading, updating and deleting documents. I worked with collections and explored how data is stored and managed in MongoDB.
 
-### 🗓️ Day 24 — 15 July 2026
+### Day 24 — Wednesday, 15 July 2026
+
 **Mongoose and Database Models**
 
-Today I learned about Mongoose and how it connects Node.js applications with MongoDB. I studied schemas, models and validation. I also practised creating a simple model and performing database operations through a backend application.
+Today I learned about Mongoose and how it connects a Node.js application with MongoDB. I explored schemas, models and validation, and created a simple model to practise performing database operations through the backend.
 
-### 🗓️ Day 25 — 16 July 2026
-**Project Planning – FinTrack**
+### Day 25 — Thursday, 16 July 2026
 
-Today I started planning my main project, FinTrack. The idea was to develop a personal finance management application that helps users manage their income, expenses and savings in one place. I identified the main features and started setting up the project structure.
+**Planning the FinTrack Project**
 
-### 🗓️ Day 26 — 17 July 2026
-**FinTrack – Frontend Development**
+I started planning my main practical project, FinTrack. The idea was to build a personal finance management application where users could manage their income, expenses and savings in one place.
 
-Today I worked on the frontend structure of FinTrack using React and Vite. I started creating the basic pages and components, including the landing page, login page, signup page and dashboard. I also worked on the overall design and layout of the application.
+I listed the main features I wanted to include and started thinking about how the frontend, backend and database would work together.
 
-### 🗓️ Day 27 — 18 July 2026
-**FinTrack – UI and Navigation**
+### Day 26 — Friday, 17 July 2026
 
-Today I focused on designing the dashboard and navigation system of FinTrack. I worked on creating a clean interface with different sections for transactions, budgets, savings goals and analytics. I also improved the styling and responsiveness of the frontend.
+**FinTrack — Frontend Development**
 
-### 🗓️ Day 28 — 19 July 2026
-**FinTrack – Backend Setup**
+I started building the FinTrack frontend using React and Vite. I worked on the initial structure of the application and created the first versions of the landing page, login page, signup page and dashboard.
 
-Today I started working on the backend of FinTrack using Node.js and Express.js. I created the basic server setup, configured API routes and started connecting the backend with MongoDB Atlas. I also worked on defining the database models required for the project.
+I also started working on the overall layout and visual style of the application.
 
----
+### Day 27 — Saturday, 18 July 2026
 
-### ✅ Week 04 — Learning Summary
+**FinTrack — Dashboard and Navigation**
 
-- Learned MongoDB database fundamentals and CRUD operations.
-- Connected Node.js applications with MongoDB using Mongoose.
-- Planned the FinTrack project and identified its main modules.
-- Started developing the frontend using React.
-- Set up the backend and database connection.
+Today I focused on the dashboard and navigation system. I worked on organising different sections of the application, including transactions, budgets, savings goals and analytics.
 
----
+I also made changes to the styling and layout to keep the interface clean and easy to use.
 
-# 📅 WEEK 05
-### 20 July – 24 July 2026
-**Focus:** FinTrack Development, Integration & Testing
+### Day 28 — Sunday, 19 July 2026
+
+**FinTrack — Backend Setup**
+
+I started setting up the FinTrack backend using Node.js and Express.js. I created the basic server structure, configured API routes and began connecting the application to MongoDB Atlas.
+
+I also worked on planning and defining the database models required for the different modules.
 
 ---
 
-### 🗓️ Day 29 — 20 July 2026
-**FinTrack – User Authentication**
+### Week 04 Review
 
-Today I worked on the user authentication system of FinTrack. I implemented the signup and login functionality and studied how user passwords are securely hashed. I also worked on JWT-based authentication and protected routes so that users can access their own accounts.
+This was the week when I started applying the technologies I had learned to an actual project.
 
-### 🗓️ Day 30 — 21 July 2026
-**FinTrack – Transaction Management**
-
-Today I worked on the transaction management module. I implemented functionality to add income and expense transactions and store them in the database. I also worked on displaying transaction records on the frontend and connecting the frontend with backend APIs.
-
-### 🗓️ Day 31 — 22 July 2026
-**FinTrack – Budgets and Savings Goals**
-
-Today I worked on the budget and savings goals modules. I added functionality to create monthly budgets for different categories and track spending against those budgets. I also worked on savings goals where users can set a target amount and track their progress.
-
-### 🗓️ Day 32 — 23 July 2026
-**FinTrack – Analytics and Dashboard**
-
-Today I worked on the analytics and dashboard features of FinTrack. I added calculations for income, expenses, savings rate and cash flow. I also worked on charts and visual representations to help users understand their financial activities more easily. I tested different features and fixed some errors.
-
-### 🗓️ Day 33 — 24 July 2026
-**FinTrack – Testing and Final Improvements**
-
-Today I focused on testing and improving the overall FinTrack application. I checked the frontend and backend integration, database operations, authentication and different application modules. I fixed bugs, improved the user interface and reviewed the complete project. I also understood the importance of testing and maintaining a full-stack web application.
+- Learned MongoDB and basic database operations.
+- Used Mongoose for database schemas and models.
+- Planned the structure and features of FinTrack.
+- Started building the frontend with React and Vite.
+- Set up the Express backend and MongoDB connection.
 
 ---
 
-### ✅ Week 05 — Learning Summary
+# Week 05 — Building and Testing FinTrack
 
-- Implemented user authentication and protected routes.
-- Developed transaction management functionality.
-- Worked on budgets and savings goals.
-- Added dashboard calculations and analytics.
-- Tested the application and improved its overall functionality.
+**20 July – 24 July 2026**
 
----
+*Learning focus: Authentication, application modules, frontend-backend integration and testing.*
 
-# 🚀 Final Project — FinTrack
-
-**FinTrack – Personal Finance Management System**
-
-During the training, I worked on FinTrack as my major practical project. It helped me apply the concepts I learned in frontend development, backend development and database management.
-
-### 🛠️ Technologies Used
-
-- **Frontend:** React.js, Vite, CSS
-- **Backend:** Node.js, Express.js
-- **Database:** MongoDB Atlas, Mongoose
-- **Authentication:** JWT and bcrypt
-- **Deployment:** Vercel and Render
-
-### ✨ Key Features Developed
-
-- User registration and login.
-- Income and expense management.
-- Monthly category-wise budgets.
-- Savings goals and progress tracking.
-- Financial analytics and charts.
-- Recurring transaction management.
-- CSV import and export.
-- Dashboard with financial summaries.
-
-### 🔗 Project Links
-
-- **Live Application:** [FinTrack](https://fin-track-delta-ten.vercel.app)
-- **GitHub Repository:** [View Source Code](https://github.com/Punnerveer/FinTrack)
+The final week was mostly dedicated to FinTrack. Instead of studying each technology separately, I started using them together to build different parts of the application. This gave me a better understanding of how a full-stack project works in practice.
 
 ---
 
-## 🎯 Overall Learning Outcome
+### Day 29 — Monday, 20 July 2026
 
-This training helped me understand the complete process of developing a full-stack web application, starting from basic HTML and CSS to building a functional application using React, Node.js, Express.js and MongoDB.
+**FinTrack — User Authentication**
 
-I gained practical experience in frontend development, backend APIs, database connectivity, authentication, debugging and application deployment. Working on FinTrack also helped me understand how different technologies work together to solve a real-world problem.
+Today I worked on the user authentication system. I implemented signup and login functionality and explored password hashing using bcrypt.
 
-**The training was a valuable learning experience and gave me a stronger foundation in Full Stack Web Development.**
+I also worked with JWT-based authentication and protected routes so that users could access their own account-related data after signing in.
+
+### Day 30 — Tuesday, 21 July 2026
+
+**FinTrack — Transaction Management**
+
+Today I worked on the transaction management module. I implemented the functionality to add income and expense transactions and store them in the database.
+
+I also connected the frontend with the backend APIs and worked on displaying saved transaction records in the application.
+
+### Day 31 — Wednesday, 22 July 2026
+
+**FinTrack — Budgets and Savings Goals**
+
+I worked on the budgets and savings goals modules today. I added functionality for creating monthly budgets under different categories and tracking spending against those limits.
+
+I also worked on savings goals, allowing users to set a target amount and monitor their progress.
+
+### Day 32 — Thursday, 23 July 2026
+
+**FinTrack — Dashboard and Analytics**
+
+Today I focused on the dashboard and analytics features. I worked on calculating income, expenses, cash flow and savings rate.
+
+I also added charts and visual summaries to make financial information easier to understand. Along with this, I tested the existing modules and fixed a few issues.
+
+### Day 33 — Friday, 24 July 2026
+
+**FinTrack — Testing and Final Improvements**
+
+On the final day, I focused on testing the overall application. I checked the frontend and backend integration, database operations, authentication and the different modules.
+
+I fixed bugs, made some UI improvements and reviewed how the complete application was working. It was a useful experience because I got to see how all the technologies I had learned came together in one project.
 
 ---
 
-<sub>📖 End of Training Diary | 22 June 2026 – 24 July 2026</sub>
+### Week 05 Review
+
+The final week was about putting everything together and making the application work as a complete system.
+
+- Implemented signup, login and protected routes.
+- Developed income and expense management.
+- Worked on monthly budgets and savings goals.
+- Added financial summaries and analytics.
+- Tested the application and improved its functionality.
+
+---
+
+# Final Project — FinTrack
+
+## Personal Finance Management System
+
+FinTrack was the main practical project I worked on during the training. The aim was to create a single application where users could record their income and expenses, plan monthly budgets and keep track of savings goals.
+
+Working on this project gave me an opportunity to use the frontend, backend and database concepts together rather than treating them as separate topics.
+
+### Technology Stack
+
+| Layer | Technologies |
+|:--|:--|
+| Frontend | React.js, Vite, CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas, Mongoose |
+| Authentication | JWT, bcrypt |
+| Deployment | Vercel, Render |
+
+### Main Features
+
+- **User Authentication:** Registration, login and protected account access.
+- **Transaction Management:** Add, edit, delete and manage income and expense records.
+- **Budget Management:** Set monthly budgets for different spending categories.
+- **Savings Goals:** Set savings targets and track progress towards them.
+- **Financial Analytics:** View income, expenses, cash flow and spending patterns.
+- **Recurring Transactions:** Manage recurring transaction rules.
+- **CSV Support:** Import and export transaction records.
+- **Dashboard:** View important financial summaries in one place.
+
+### Project Links
+
+| Resource | Link |
+|:--|:--|
+| Live Application | [Open FinTrack](https://fin-track-delta-ten.vercel.app) |
+| Source Code | [GitHub Repository](https://github.com/Punnerveer/FinTrack) |
+
+---
+
+# Overall Learning Outcome
+
+Looking back at these five weeks, the biggest change was going from writing basic HTML pages to understanding how a complete web application is built.
+
+I started with HTML and CSS, moved on to JavaScript and React, and then explored backend development using Node.js and Express.js. Learning MongoDB helped me understand how application data is stored and managed.
+
+The work on FinTrack brought all these topics together. I got practical experience with creating user interfaces, developing APIs, connecting a database, implementing authentication, handling application data and testing different features.
+
+There is still a lot more to learn, but this training gave me a much clearer understanding of full-stack web development and a good starting point for building more complex projects.
+
+---
+
+*End of Training Diary*
+
+**Training Period:** 22 June 2026 – 24 July 2026
+
+**Major Project:** FinTrack — Personal Finance Management System
